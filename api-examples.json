@@ -1,0 +1,107 @@
+{
+  "listings_public_example": {
+    "description": "Public ilanları listeleme endpoint'i için örnek response",
+    "endpoint": "GET /wp-json/amator/v1/listings/public",
+    "response": {
+      "success": true,
+      "data": [
+        {
+          "id": 1,
+          "title": "Yaesu FT-857D Telsiz",
+          "description": "Az kullanılmış, temiz Yaesu FT-857D telsiz. HF/VHF/UHF özellikleri mevcut. Orijinal kutusu ve aksesuarları ile birlikte.",
+          "price": "8500 TL",
+          "category": "HF Telsizler",
+          "location": "İstanbul, Kadıköy",
+          "date": "2024-01-15 14:30:00",
+          "author": "TA1ABC",
+          "images": [
+            "https://example.com/wp-content/uploads/2024/01/yaesu-front.jpg",
+            "https://example.com/wp-content/uploads/2024/01/yaesu-back.jpg",
+            "https://example.com/wp-content/uploads/2024/01/yaesu-accessories.jpg"
+          ],
+          "thumbnail": "https://example.com/wp-content/uploads/2024/01/yaesu-thumb.jpg",
+          "status": "Aktif"
+        },
+        {
+          "id": 2,
+          "title": "Baofeng UV-5R El Telsizi",
+          "description": "Sıfır kutusunda Baofeng UV-5R el telsizi. VHF/UHF dual band.",
+          "price": "450 TL",
+          "category": "El Telsizleri",
+          "location": "Ankara, Çankaya",
+          "date": "2024-01-14 10:15:00",
+          "author": "TA2XYZ",
+          "images": [
+            "https://example.com/wp-content/uploads/2024/01/baofeng.jpg"
+          ],
+          "thumbnail": "https://example.com/wp-content/uploads/2024/01/baofeng-thumb.jpg",
+          "status": "Aktif"
+        },
+        {
+          "id": 3,
+          "title": "Diamond X-50 Anten",
+          "description": "Diamond marka X-50 model VHF/UHF anten. 2 yıllık, çok temiz durumda.",
+          "price": "1200 TL",
+          "category": "Antenler",
+          "location": "İzmir, Karşıyaka",
+          "date": "2024-01-13 16:45:00",
+          "author": "TA3DEF",
+          "images": [
+            "https://example.com/wp-content/uploads/2024/01/diamond-x50-1.jpg",
+            "https://example.com/wp-content/uploads/2024/01/diamond-x50-2.jpg"
+          ],
+          "thumbnail": "https://example.com/wp-content/uploads/2024/01/diamond-thumb.jpg",
+          "status": "Aktif"
+        }
+      ],
+      "total": 3,
+      "page": 1,
+      "perPage": 20
+    }
+  },
+  "listing_detail_example": {
+    "description": "İlan detayı endpoint'i için örnek response",
+    "endpoint": "GET /wp-json/amator/v1/listings/{id}",
+    "response": {
+      "success": true,
+      "data": {
+        "id": 1,
+        "title": "Yaesu FT-857D Telsiz",
+        "description": "Az kullanılmış, temiz Yaesu FT-857D telsiz. HF/VHF/UHF özellikleri mevcut. Orijinal kutusu ve aksesuarları ile birlikte.\n\nÖzellikler:\n- HF/VHF/UHF coverage\n- 100W çıkış gücü\n- DSP filtering\n- Digital modes desteği\n- Orijinal mikrofon\n- Orijinal kutu ve manual\n\nTakas: Düşünülür\nKargo: Alıcıya aittir",
+        "price": "8500 TL",
+        "category": "HF Telsizler",
+        "location": "İstanbul, Kadıköy",
+        "date": "2024-01-15 14:30:00",
+        "author": "TA1ABC",
+        "images": [
+          "https://example.com/wp-content/uploads/2024/01/yaesu-front.jpg",
+          "https://example.com/wp-content/uploads/2024/01/yaesu-back.jpg",
+          "https://example.com/wp-content/uploads/2024/01/yaesu-accessories.jpg",
+          "https://example.com/wp-content/uploads/2024/01/yaesu-box.jpg",
+          "https://example.com/wp-content/uploads/2024/01/yaesu-manual.jpg"
+        ],
+        "thumbnail": "https://example.com/wp-content/uploads/2024/01/yaesu-thumb.jpg",
+        "status": "Aktif"
+      }
+    }
+  },
+  "error_example": {
+    "description": "Hata durumu için örnek response",
+    "response": {
+      "success": false,
+      "message": "İlan bulunamadı",
+      "error_code": 404
+    }
+  },
+  "empty_list_example": {
+    "description": "İlan olmadığında örnek response",
+    "response": {
+      "success": true,
+      "data": [],
+      "total": 0,
+      "page": 1,
+      "perPage": 20
+    }
+  }
+}
+
